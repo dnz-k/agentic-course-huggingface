@@ -1,0 +1,6 @@
+numpy
+pandas==2.2.2
+llama-index
+langchain
+# 3.13 ve üstünde torch’u atla, 3.12 ve altına kur
+torch; python_version < "3.13"
